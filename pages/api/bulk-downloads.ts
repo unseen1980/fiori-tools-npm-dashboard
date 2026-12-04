@@ -61,12 +61,12 @@ async function fetchPackageDownloads(pkg: string, retries = 2): Promise<Download
 
 // Pre-computed download statistics (updated periodically)
 // This is embedded directly to avoid filesystem access issues on serverless platforms
-// Last updated: 2026-12-03 - fetched from npm API for 92 @sap-ux and @sap packages
+// Last updated: 2026-12-04 - fetched from npm API for 92 @sap-ux and @sap packages
 const STATIC_CACHE: CachedData = {
-    total: 8119863,
+    total: 8053988,
     packages: [],
-    timestamp: 1796278528123,
-    fetchedAt: '2026-12-03T06:15:28.123Z'
+    timestamp: 1796364733170,
+    fetchedAt: '2026-12-04T06:12:13.170Z'
 };
 
 export default async function handler(
